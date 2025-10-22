@@ -5,5 +5,5 @@ pillow
 h5py
 pydot
 keras
-tensorflow-gpu
+tensorflow
 opencv-python
